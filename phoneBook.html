@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="phoneBookStyle.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">
+            React Phone <span>Agenda</span>
+        </h1>
+
+        <div class="layout">
+            <div class="card form-card">
+            <h2>Agregar contactos</h2>
+            <p class="subtitle">
+                Añade Contactos y <strong>Administralos</strong>
+            </p>
+
+            <form>
+                <label>Nombre</label>
+                <input type="text" placeholder="Juan" />
+
+                <label>Apellido</label>
+                <input type="text" placeholder="Pablo" />
+
+                <label>Número de Teléfono</label>
+                <input type="text" placeholder="951-234-341" />
+
+                <button type="submit" class="primary-btn">
+                AÑADIR CONTACTO
+                </button>
+            </form>
+            </div>
+
+            <div class="contact-list">
+            <div class="card contact-card">
+                <div>
+                <h3>Marcos Julian</h3>
+                <p>9512398173</p>
+                </div>
+                <div class="actions">
+                <button class="edit-btn">Edit</button>
+                <button class="delete-btn">Delete</button>
+                </div>
+            </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
